@@ -1,0 +1,12 @@
+# Bibliotecas opcionais para enriquecer o projeto
+# As estruturas de dados são implementadas do zero (sem dependências externas)
+
+# Necessário para rodar o projeto (Python padrão, sem instalação extra)
+# urllib (built-in) — conexão com a API da NASA
+# json   (built-in) — serialização dos dados
+# csv    (built-in) — leitura/escrita de CSV
+
+# Opcional: visualizações e análise avançada
+# pandas>=2.0.0
+# matplotlib>=3.7.0
+# numpy>=1.24.0
